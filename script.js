@@ -49,8 +49,7 @@ document.querySelectorAll(".faq button").forEach(function (question) {
   });
 });
 
-// Demonstration form (Contact page): checks the fields and shows a summary.
-// Nothing is sent or saved anywhere.
+// Demo form (Contact page): checks the fields and shows a summary.
 const form = document.getElementById("reserveForm");
 if (form) {
   form.addEventListener("submit", function (event) {
@@ -70,7 +69,7 @@ if (form) {
     setError("visitError", visit ? "" : "Please pick a visit type.");
     const result = document.getElementById("formResult");
     if (ok) {
-      result.textContent = "Thanks, " + name + "! This is a demonstration form, so nothing was sent. " +
+      result.textContent = "Thanks, " + name + "! (Demo only.) " +
         "Your request: " + visit + " for " + guests + (guests === 1 ? " guest." : " guests.");
       result.classList.remove("hidden");
       form.reset();
