@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Corner Art Cafe, a fictional art cafe with local art on the walls.">
+  <title>Menu | Corner Art Cafe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="logo" href="index.html">&#9749; Corner <span>Art</span> Cafe</a>
+      <div class="tools">
+        <button id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
+        <button id="themeToggle" type="button">Dark mode</button>
+      </div>
+      <nav id="siteNav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active" aria-current="page">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1>Menu</h1>
+    <p>Pick a category to filter the menu. Prices are fictional.</p>
+    <div class="filters" role="group" aria-label="Filter menu">
+      <button type="button" class="on" data-filter="all">All</button>
+      <button type="button" data-filter="drinks">Drinks</button>
+      <button type="button" data-filter="food">Food</button>
+      <button type="button" data-filter="sweets">Sweets</button>
+    </div>
+    <div class="grid">
+      <article class="card menu-item" data-category="drinks"><h3>Mocha <span class="price">$4.75</span></h3><p>Espresso, steamed milk, and a dark chocolate drizzle.</p></article>
+      <article class="card menu-item" data-category="drinks"><h3>House Drip <span class="price">$2.50</span></h3><p>Our house drip coffee, refilled free while you browse the walls.</p></article>
+      <article class="card menu-item" data-category="drinks"><h3>Chai Latte <span class="price">$4.25</span></h3><p>Spiced black tea with oat or whole milk.</p></article>
+      <article class="card menu-item" data-category="food"><h3>Turkey Panini <span class="price">$8.50</span></h3><p>Turkey, provolone, and pesto, pressed warm.</p></article>
+      <article class="card menu-item" data-category="food"><h3>Everything Bagel <span class="price">$4.00</span></h3><p>Toasted everything bagel with cream cheese or butter.</p></article>
+      <article class="card menu-item" data-category="food"><h3>Tomato Soup <span class="price">$5.75</span></h3><p>Tomato basil soup with a slice of bread.</p></article>
+      <article class="card menu-item" data-category="sweets"><h3>Chocolate Chip Cookies <span class="price">$1.75</span></h3><p>Chocolate chip cookies, baked fresh every morning.</p></article>
+      <article class="card menu-item" data-category="sweets"><h3>Sea Salt Brownie <span class="price">$3.50</span></h3><p>A fudgy brownie with sea salt on top.</p></article>
+      <article class="card menu-item" data-category="sweets"><h3>Blueberry Muffin <span class="price">$3.25</span></h3><p>Blueberry muffin with a crumb topping.</p></article>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Corner Art Cafe. A fictional business created for CIS 211 Project #2. No real orders, bookings, or payments.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

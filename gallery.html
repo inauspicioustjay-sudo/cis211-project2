@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Corner Art Cafe, a fictional art cafe with local art on the walls.">
+  <title>Gallery | Corner Art Cafe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="logo" href="index.html">&#9749; Corner <span>Art</span> Cafe</a>
+      <div class="tools">
+        <button id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
+        <button id="themeToggle" type="button">Dark mode</button>
+      </div>
+      <nav id="siteNav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html" class="active" aria-current="page">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1>Gallery</h1>
+    <p>Here is some of the art on our walls this month. All artists and pieces are fictional.</p>
+    <div class="grid">
+      <article class="card"><h3>Morning Window</h3><p>A watercolor of sunlight coming through a cafe window.</p></article>
+      <article class="card"><h3>City Lines</h3><p>A black ink drawing of the street outside, full of tiny details.</p></article>
+      <article class="card"><h3>Blue Cups</h3><p>A bright acrylic painting of coffee cups stacked on a shelf.</p></article>
+    </div>
+    <h2>Questions</h2>
+    <p>Click a question to see the answer.</p>
+    <div class="faq">
+      <button type="button" aria-expanded="false">Is the art for sale?</button>
+      <p class="answer hidden">Most pieces are. Ask at the counter for prices.</p>
+      <button type="button" aria-expanded="false">Does it cost anything to look around?</button>
+      <p class="answer hidden">No. Looking is always free.</p>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Corner Art Cafe. A fictional business created for CIS 211 Project #2. No real orders, bookings, or payments.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

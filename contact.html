@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Corner Art Cafe, a fictional art cafe with local art on the walls.">
+  <title>Contact | Corner Art Cafe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="logo" href="index.html">&#9749; Corner <span>Art</span> Cafe</a>
+      <div class="tools">
+        <button id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
+        <button id="themeToggle" type="button">Dark mode</button>
+      </div>
+      <nav id="siteNav" aria-label="Main">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1>Contact us</h1>
+    <p class="notice">This is a demonstration form for a class project. Nothing is sent, stored, or booked.</p>
+    <form id="reserveForm" novalidate>
+      <div>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name">
+        <p class="error" id="nameError" aria-live="polite"></p>
+      </div>
+      <div>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email">
+        <p class="error" id="emailError" aria-live="polite"></p>
+      </div>
+      <div>
+        <label for="guests">Number of guests (1-8)</label>
+        <input id="guests" name="guests" type="number" min="1" max="8" value="2">
+        <p class="error" id="guestsError" aria-live="polite"></p>
+      </div>
+      <div>
+        <label for="visit">Visit type</label>
+        <select id="visit" name="visit">
+          <option value="">Choose one</option>
+          <option>Table for coffee</option>
+          <option>Group visit</option>
+          <option>Question about buying art</option>
+        </select>
+        <p class="error" id="visitError" aria-live="polite"></p>
+      </div>
+      <div>
+        <label for="notes">Notes (optional)</label>
+        <textarea id="notes" name="notes" rows="3"></textarea>
+      </div>
+      <button class="btn" type="submit">Send</button>
+    </form>
+    <p id="formResult" class="hidden" aria-live="polite"></p>
+    <h2>Find us</h2>
+    <p>123 Example Street, Brooklyn, NY (fictional address). Email: hello@cornerartcafe.example</p>
+  </main>
+  <footer>
+    <p>&copy; 2026 Corner Art Cafe. A fictional business created for CIS 211 Project #2. No real orders, bookings, or payments.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
