@@ -18,4 +18,4 @@ A four-page website for a fictional art cafe with local art on the walls, built 
 
 The layout is responsive: three columns on desktop, two on tablets, one on phones, with a collapsible menu on small screens.
 
-Corner Art Cafe is fictional. The site takes no real orders, bookings, or payments.
+Corner Art Cafe is fictional.
